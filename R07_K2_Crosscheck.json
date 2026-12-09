@@ -1,0 +1,14 @@
+{
+  "scope": "K2 Core V0.1 I1 local exact interval cross-check, development evidence only",
+  "checks": {
+    "Tl": "EMPTY",
+    "U": "EMPTY",
+    "Th": "EMPTY",
+    "tl_two_edits": [
+      "122687/199000",
+      "123413/199000"
+    ],
+    "tl_swap": "EMPTY"
+  },
+  "solver_sha256": "483fb680a57f1f954482691a58f936dd4e56bed5f429e78f5c8549ee161c361e"
+}

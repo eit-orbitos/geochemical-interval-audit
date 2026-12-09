@@ -1,0 +1,1125 @@
+{
+  "A. Soil geochemistry, mapping and background": [
+    {
+      "doi": "10.46763/geol2539115s",
+      "title": "Spatial distribution of thallium in the soils of North Macedonia",
+      "authors": [
+        "Trajče Stafilov",
+        "Robert Šajn"
+      ],
+      "year": 2025,
+      "journal": "Geologica Macedonica",
+      "volume": "39",
+      "issue": "1",
+      "pages": "15-26",
+      "verification": "Journal byline for authors, Crossref journal-article record for publication details",
+      "id": "r01",
+      "verification_url": "https://js.ugd.edu.mk/index.php/GEOLMAC/article/view/7370"
+    },
+    {
+      "doi": "10.3390/min15101063",
+      "title": "Spatial Distribution of Uranium and Thorium in the Soils of North Macedonia",
+      "authors": [
+        "Trajče Stafilov",
+        "Robert Šajn"
+      ],
+      "year": 2025,
+      "journal": "Minerals",
+      "volume": "15",
+      "issue": "10",
+      "pages": "1063",
+      "verification": "Crossref journal-article record",
+      "id": "r02"
+    },
+    {
+      "doi": "10.1016/j.gexplo.2012.12.007",
+      "title": "Ce, La and Y concentrations in agricultural and grazing-land soils of Europe",
+      "authors": [
+        "Martiya Sadeghi",
+        "Paola Petrosino",
+        "Anna Ladenberger",
+        "Stefano Albanese",
+        "Madelen Andersson",
+        "George Morris",
+        "Annamaria Lima",
+        "Benedetto De Vivo"
+      ],
+      "year": 2013,
+      "journal": "Journal of Geochemical Exploration",
+      "volume": "133",
+      "issue": null,
+      "pages": "202-213",
+      "verification": "Crossref journal-article record",
+      "id": "r03"
+    },
+    {
+      "doi": "10.1016/j.apgeochem.2005.12.002",
+      "title": "Geochemical mapping in northern Honshu, Japan",
+      "authors": [
+        "Masumi Ujiie-Mikoshiba",
+        "Noboru Imai",
+        "Shigeru Terashima",
+        "Yoshiko Tachibana",
+        "Takashi Okai"
+      ],
+      "year": 2006,
+      "journal": "Applied Geochemistry",
+      "volume": "21",
+      "issue": "3",
+      "pages": "492-514",
+      "verification": "Crossref journal-article record",
+      "id": "r04"
+    },
+    {
+      "doi": "10.1016/j.gexplo.2024.107618",
+      "title": "GEMAS: Boron as a geochemical proxy for weathering of European agricultural soil",
+      "authors": [
+        "Philippe Négrel",
+        "Anna Ladenberger",
+        "Alecos Demetriades",
+        "Clemens Reimann",
+        "Manfred Birke",
+        "Martiya Sadeghi"
+      ],
+      "year": 2024,
+      "journal": "Journal of Geochemical Exploration",
+      "volume": "267",
+      "issue": null,
+      "pages": "107618",
+      "verification": "Crossref journal-article record",
+      "id": "r05"
+    },
+    {
+      "doi": "10.1016/j.apgeochem.2014.07.017",
+      "title": "GEMAS: Spatial distribution of the pH of European agricultural and grazing land soil",
+      "authors": [
+        "Clea Fabian",
+        "Clemens Reimann",
+        "Karl Fabian",
+        "Manfred Birke",
+        "Rainer Baritz",
+        "Edith Haslinger"
+      ],
+      "year": 2014,
+      "journal": "Applied Geochemistry",
+      "volume": "48",
+      "issue": null,
+      "pages": "207-216",
+      "verification": "Crossref journal-article record",
+      "id": "r06"
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2005.01.047",
+      "title": "Geochemical background—concept and reality",
+      "authors": [
+        "Clemens Reimann",
+        "Robert G. Garrett"
+      ],
+      "year": 2005,
+      "journal": "Science of The Total Environment",
+      "volume": "350",
+      "issue": "1-3",
+      "pages": "12-27",
+      "verification": "Crossref journal-article record",
+      "id": "r07"
+    },
+    {
+      "doi": "10.1021/es001339o",
+      "title": "Intrinsic Flaws of Element Enrichment Factors (EFs) in Environmental Geochemistry",
+      "authors": [
+        "Clemens Reimann",
+        "Patrice de Caritat"
+      ],
+      "year": 2000,
+      "journal": "Environmental Science & Technology",
+      "volume": "34",
+      "issue": "24",
+      "pages": "5084-5091",
+      "verification": "Crossref journal-article record",
+      "id": "r08"
+    },
+    {
+      "doi": "10.1016/s0883-2927(01)00066-x",
+      "title": "Factor analysis applied to regional geochemical data: problems and possibilities",
+      "authors": [
+        "Clemens Reimann",
+        "Peter Filzmoser",
+        "Robert G. Garrett"
+      ],
+      "year": 2002,
+      "journal": "Applied Geochemistry",
+      "volume": "17",
+      "issue": "3",
+      "pages": "185-206",
+      "verification": "Crossref journal-article record",
+      "id": "r09"
+    },
+    {
+      "doi": "10.1016/j.apgeochem.2011.03.116",
+      "title": "A national-scale geochemical and mineralogical survey of soils of the conterminous United States",
+      "authors": [
+        "David B. Smith",
+        "William F. Cannon",
+        "Laurel G. Woodruff"
+      ],
+      "year": 2011,
+      "journal": "Applied Geochemistry",
+      "volume": "26",
+      "issue": null,
+      "pages": "S250-S255",
+      "verification": "Crossref journal-article record",
+      "id": "r10"
+    },
+    {
+      "doi": "10.1007/s40726-016-0026-4",
+      "title": "Rare Earth Elements in the Soil Environment",
+      "authors": [
+        "Silvio J. Ramos",
+        "Guilherme S. Dinali",
+        "Cynthia Oliveira",
+        "Gabriel C. Martins",
+        "Cristiano G. Moreira",
+        "José O. Siqueira",
+        "Luiz R. G. Guilherme"
+      ],
+      "year": 2016,
+      "journal": "Current Pollution Reports",
+      "volume": "2",
+      "issue": "1",
+      "pages": "28-50",
+      "verification": "Crossref journal-article record",
+      "id": "r11"
+    },
+    {
+      "doi": "10.1016/j.apgeochem.2016.08.014",
+      "title": "Use of GEMAS data for risk assessment of cadmium in European agricultural and grazing land soil under the REACH Regulation",
+      "authors": [
+        "Manfred Birke",
+        "Clemens Reimann",
+        "Koen Oorts",
+        "Uwe Rauch",
+        "Alecos Demetriades",
+        "Enrico Dinelli",
+        "Anna Ladenberger",
+        "Josip Halamić",
+        "Mateja Gosar",
+        "Fabian Jähne-Klingberg"
+      ],
+      "year": 2016,
+      "journal": "Applied Geochemistry",
+      "volume": "74",
+      "issue": null,
+      "pages": "109-121",
+      "verification": "Crossref journal-article record",
+      "id": "r12"
+    },
+    {
+      "doi": "10.1016/j.jcis.2004.04.007",
+      "title": "Impact of humate complexation on the adsorption of REE onto Fe oxyhydroxide",
+      "authors": [
+        "Mélanie Davranche",
+        "Olivier Pourret",
+        "Gérard Gruau",
+        "Aline Dia"
+      ],
+      "year": 2004,
+      "journal": "Journal of Colloid and Interface Science",
+      "volume": "277",
+      "issue": "2",
+      "pages": "271-279",
+      "verification": "Crossref journal-article record",
+      "id": "r13"
+    },
+    {
+      "doi": "10.1016/j.chemosphere.2020.126801",
+      "title": "Mobilization and partitioning of rare earth elements in the presence of humic acids and siderophores",
+      "authors": [
+        "Wenshuai Li",
+        "Xiao-Ming Liu"
+      ],
+      "year": 2020,
+      "journal": "Chemosphere",
+      "volume": "254",
+      "issue": null,
+      "pages": "126801",
+      "verification": "Crossref journal-article record",
+      "id": "r14"
+    },
+    {
+      "doi": "10.1016/j.gexplo.2016.05.007",
+      "title": "Geochemistry, mineralogy, and isotope composition of Pb, Zn, and Cu in primary ores, gossan and barren ferruginous crust from the Perkoa base metal deposit, Burkina Faso",
+      "authors": [
+        "B. Kříbek",
+        "J. Zachariáš",
+        "I. Knésl",
+        "J. Míková",
+        "M. Mihaljevič",
+        "F. Veselovský",
+        "O. Bamba"
+      ],
+      "year": 2016,
+      "journal": "Journal of Geochemical Exploration",
+      "volume": "168",
+      "issue": null,
+      "pages": "49-64",
+      "verification": "Crossref journal-article record",
+      "id": "r15"
+    }
+  ],
+  "B. Compositional data and elemental ratios": [
+    {
+      "doi": "10.1023/a:1023818214614",
+      "title": "Isometric Logratio Transformations for Compositional Data Analysis",
+      "authors": [
+        "J. J. Egozcue",
+        "V. Pawlowsky-Glahn",
+        "G. Mateu-Figueras",
+        "C. Barceló-Vidal"
+      ],
+      "year": 2003,
+      "journal": "Mathematical Geology",
+      "volume": "35",
+      "issue": "3",
+      "pages": "279-300",
+      "verification": "Crossref journal-article record",
+      "id": "r16"
+    },
+    {
+      "doi": "10.1093/biomet/70.1.57",
+      "title": "Principal component analysis of compositional data",
+      "authors": [
+        "J. Aitchison"
+      ],
+      "year": 1983,
+      "journal": "Biometrika",
+      "volume": "70",
+      "issue": "1",
+      "pages": "57-65",
+      "verification": "Crossref journal-article record",
+      "id": "r17"
+    },
+    {
+      "doi": "10.1023/a:1007529726302",
+      "title": "Logratio Analysis and Compositional Distance",
+      "authors": [
+        "J. Aitchison",
+        "C. Barceló-Vidal",
+        "J. A. Martín-Fernández",
+        "V. Pawlowsky-Glahn"
+      ],
+      "year": 2000,
+      "journal": "Mathematical Geology",
+      "volume": "32",
+      "issue": "3",
+      "pages": "271-275",
+      "verification": "Crossref journal-article record",
+      "id": "r18"
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2009.08.008",
+      "title": "Univariate statistical analysis of environmental (compositional) data: Problems and possibilities",
+      "authors": [
+        "Peter Filzmoser",
+        "Karel Hron",
+        "Clemens Reimann"
+      ],
+      "year": 2009,
+      "journal": "Science of The Total Environment",
+      "volume": "407",
+      "issue": "23",
+      "pages": "6100-6108",
+      "verification": "Crossref journal-article record",
+      "id": "r19"
+    },
+    {
+      "doi": "10.1002/env.966",
+      "title": "Principal component analysis for compositional data with outliers",
+      "authors": [
+        "Peter Filzmoser",
+        "Karel Hron",
+        "Clemens Reimann"
+      ],
+      "year": 2009,
+      "journal": "Environmetrics",
+      "volume": "20",
+      "issue": "6",
+      "pages": "621-632",
+      "verification": "Crossref journal-article record",
+      "id": "r20"
+    },
+    {
+      "doi": "10.1016/j.gexplo.2014.03.022",
+      "title": "Compositional data analysis in geochemistry: Are we sure to see what really occurs during natural processes?",
+      "authors": [
+        "A. Buccianti",
+        "E. Grunsky"
+      ],
+      "year": 2014,
+      "journal": "Journal of Geochemical Exploration",
+      "volume": "141",
+      "issue": null,
+      "pages": "1-5",
+      "verification": "Crossref journal-article record",
+      "id": "r21"
+    },
+    {
+      "doi": "10.1016/j.cageo.2006.11.017",
+      "title": "“compositions”: A unified R package to analyze compositional data",
+      "authors": [
+        "K. Gerald van den Boogaart",
+        "R. Tolosana-Delgado"
+      ],
+      "year": 2008,
+      "journal": "Computers & Geosciences",
+      "volume": "34",
+      "issue": "4",
+      "pages": "320-338",
+      "verification": "Crossref journal-article record",
+      "id": "r22"
+    },
+    {
+      "doi": "10.1111/j.2517-6161.1982.tb01195.x",
+      "title": "The Statistical Analysis of Compositional Data",
+      "authors": [
+        "J. Aitchison"
+      ],
+      "year": 1982,
+      "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "volume": "44",
+      "issue": "2",
+      "pages": "139-160",
+      "verification": "Crossref journal-article record",
+      "id": "r23"
+    },
+    {
+      "doi": "10.1007/s11004-005-7381-9",
+      "title": "Groups of Parts and Their Balances in Compositional Data Analysis",
+      "authors": [
+        "J. J. Egozcue",
+        "V. Pawlowsky-Glahn"
+      ],
+      "year": 2005,
+      "journal": "Mathematical Geology",
+      "volume": "37",
+      "issue": "7",
+      "pages": "795-828",
+      "verification": "Crossref journal-article record",
+      "id": "r24"
+    },
+    {
+      "doi": "10.3389/fmicb.2017.02224",
+      "title": "Microbiome Datasets Are Compositional: And This Is Not Optional",
+      "authors": [
+        "Gregory B. Gloor",
+        "Jean M. Macklaim",
+        "Vera Pawlowsky-Glahn",
+        "Juan J. Egozcue"
+      ],
+      "year": 2017,
+      "journal": "Frontiers in Microbiology",
+      "volume": "8",
+      "issue": null,
+      "pages": "2224",
+      "verification": "Crossref journal-article record",
+      "id": "r25"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1004075",
+      "title": "Proportionality: A Valid Alternative to Correlation for Relative Data",
+      "authors": [
+        "David Lovell",
+        "Vera Pawlowsky-Glahn",
+        "Juan José Egozcue",
+        "Samuel Marguerat",
+        "Jürg Bähler"
+      ],
+      "year": 2015,
+      "journal": "PLOS Computational Biology",
+      "volume": "11",
+      "issue": "3",
+      "pages": "e1004075",
+      "verification": "Crossref journal-article record",
+      "id": "r26"
+    },
+    {
+      "doi": "10.1111/1467-9876.00275",
+      "title": "Biplots of compositional data",
+      "authors": [
+        "John Aitchison",
+        "Michael Greenacre"
+      ],
+      "year": 2002,
+      "journal": "Journal of the Royal Statistical Society: Series C (Applied Statistics)",
+      "volume": "51",
+      "issue": "4",
+      "pages": "375–392",
+      "verification": "Wiley publisher record",
+      "verification_url": "https://rss.onlinelibrary.wiley.com/doi/10.1111/1467-9876.00275",
+      "id": "r27"
+    }
+  ],
+  "C. Censoring, transformations and uncertainty": [
+    {
+      "doi": "10.1016/j.chemosphere.2006.04.051",
+      "title": "Fabricating data: How substituting values for nondetects can ruin results, and what can be done about it",
+      "authors": [
+        "Dennis R. Helsel"
+      ],
+      "year": 2006,
+      "journal": "Chemosphere",
+      "volume": "65",
+      "issue": "11",
+      "pages": "2434-2439",
+      "verification": "Crossref journal-article record",
+      "id": "r28"
+    },
+    {
+      "doi": "10.1080/01621459.1983.10478017",
+      "title": "Smearing Estimate: A Nonparametric Retransformation Method",
+      "authors": [
+        "Naihua Duan"
+      ],
+      "year": 1983,
+      "journal": "Journal of the American Statistical Association",
+      "volume": "78",
+      "issue": "383",
+      "pages": "605-610",
+      "verification": "Crossref journal-article record",
+      "id": "r29"
+    },
+    {
+      "doi": "10.1111/j.2517-6161.1964.tb00553.x",
+      "title": "An Analysis of Transformations",
+      "authors": [
+        "G. E. P. Box",
+        "D. R. Cox"
+      ],
+      "year": 1964,
+      "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "volume": "26",
+      "issue": "2",
+      "pages": "211-243",
+      "verification": "Crossref journal-article record",
+      "id": "r30"
+    },
+    {
+      "doi": "10.1016/j.chemolab.2015.02.019",
+      "title": "zCompositions — R package for multivariate imputation of left-censored data under a compositional approach",
+      "authors": [
+        "Javier Palarea-Albaladejo",
+        "Josep Antoni Martín-Fernández"
+      ],
+      "year": 2015,
+      "journal": "Chemometrics and Intelligent Laboratory Systems",
+      "volume": "143",
+      "issue": null,
+      "pages": "85-96",
+      "verification": "Crossref journal-article record",
+      "id": "r31"
+    },
+    {
+      "doi": "10.1029/wr024i012p01997",
+      "title": "Estimation of descriptive statistics for multiply censored water quality data",
+      "authors": [
+        "Dennis R. Helsel",
+        "Timothy A. Cohn"
+      ],
+      "year": 1988,
+      "journal": "Water Resources Research",
+      "volume": "24",
+      "issue": "12",
+      "pages": "1997-2004",
+      "verification": "Crossref journal-article record",
+      "id": "r32"
+    },
+    {
+      "doi": "10.1016/j.apgeochem.2005.03.008",
+      "title": "Baseline models of trace elements in major aquifers of the United States",
+      "authors": [
+        "Lopaka Lee",
+        "Dennis Helsel"
+      ],
+      "year": 2005,
+      "journal": "Applied Geochemistry",
+      "volume": "20",
+      "issue": "8",
+      "pages": "1560-1570",
+      "verification": "Crossref journal-article record",
+      "id": "r33"
+    },
+    {
+      "doi": "10.1021/es071301c",
+      "title": "Evaluation of Statistical Treatments of Left-Censored Environmental Data using Coincident Uncensored Data Sets: I. Summary Statistics",
+      "authors": [
+        "Ronald C. Antweiler",
+        "Howard E. Taylor"
+      ],
+      "year": 2008,
+      "journal": "Environmental Science & Technology",
+      "volume": "42",
+      "issue": "10",
+      "pages": "3732-3738",
+      "verification": "Crossref journal-article record",
+      "id": "r34"
+    },
+    {
+      "doi": "10.1016/j.csda.2012.02.012",
+      "title": "Model-based replacement of rounded zeros in compositional data: Classical and robust approaches",
+      "authors": [
+        "J.A. Martín-Fernández",
+        "K. Hron",
+        "M. Templ",
+        "P. Filzmoser",
+        "J. Palarea-Albaladejo"
+      ],
+      "year": 2012,
+      "journal": "Computational Statistics & Data Analysis",
+      "volume": "56",
+      "issue": "9",
+      "pages": "2688-2704",
+      "verification": "Crossref journal-article record",
+      "id": "r35"
+    },
+    {
+      "doi": "10.1002/etc.4046",
+      "title": "Toward improved analysis of concentration data: Embracing nondetects",
+      "authors": [
+        "Niloofar Shoari",
+        "Jean-Sébastien Dubé"
+      ],
+      "year": 2018,
+      "journal": "Environmental Toxicology and Chemistry",
+      "volume": "37",
+      "issue": "3",
+      "pages": "643-656",
+      "verification": "Issue year verified against publication record",
+      "id": "r36",
+      "verification_url": "https://pubmed.ncbi.nlm.nih.gov/29168890/"
+    },
+    {
+      "doi": "10.1080/01621459.1986.10478246",
+      "title": "The Retransformed Mean after a Fitted Power Transformation",
+      "authors": [
+        "Jeremy M. G. Taylor"
+      ],
+      "year": 1986,
+      "journal": "Journal of the American Statistical Association",
+      "volume": "81",
+      "issue": "393",
+      "pages": "114-118",
+      "verification": "Crossref journal-article record",
+      "id": "r37"
+    },
+    {
+      "doi": "10.1080/1047322x.1990.10389587",
+      "title": "Estimation of Average Concentration in the Presence of Nondetectable Values",
+      "authors": [
+        "Richard W. Hornung",
+        "Laurence D. Reed"
+      ],
+      "year": 1990,
+      "journal": "Applied Occupational and Environmental Hygiene",
+      "volume": "5",
+      "issue": "1",
+      "pages": "46-51",
+      "verification": "Crossref journal-article record",
+      "id": "r38"
+    },
+    {
+      "doi": "10.1289/ehp.7199",
+      "title": "Epidemiologic Evaluation of Measurement Data in the Presence of Detection Limits",
+      "authors": [
+        "Jay H. Lubin",
+        "Joanne S. Colt",
+        "David Camann",
+        "Scott Davis",
+        "James R. Cerhan",
+        "Richard K. Severson",
+        "Leslie Bernstein",
+        "Patricia Hartge"
+      ],
+      "year": 2004,
+      "journal": "Environmental Health Perspectives",
+      "volume": "112",
+      "issue": "17",
+      "pages": "1691-1696",
+      "verification": "Crossref journal-article record",
+      "id": "r39"
+    }
+  ],
+  "D. Summary validation and reproducibility": [
+    {
+      "doi": "10.1214/aos/1176348396",
+      "title": "Ignorability and Coarse Data",
+      "authors": [
+        "Daniel F. Heitjan",
+        "Donald B. Rubin"
+      ],
+      "year": 1991,
+      "journal": "The Annals of Statistics",
+      "volume": "19",
+      "issue": "4",
+      "pages": "2244-2253",
+      "verification": "Crossref journal-article record",
+      "id": "r40"
+    },
+    {
+      "doi": "10.1038/sdata.2016.18",
+      "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+      "authors": [
+        "Mark D. Wilkinson",
+        "Michel Dumontier",
+        "IJsbrand Jan Aalbersberg",
+        "Gabrielle Appleton",
+        "Myles Axton",
+        "Arie Baak",
+        "Niklas Blomberg",
+        "Jan-Willem Boiten",
+        "Luiz Bonino da Silva Santos",
+        "Philip E. Bourne",
+        "Jildau Bouwman",
+        "Anthony J. Brookes",
+        "Tim Clark",
+        "Mercè Crosas",
+        "Ingrid Dillo",
+        "Olivier Dumon",
+        "Scott Edmunds",
+        "Chris T. Evelo",
+        "Richard Finkers",
+        "Alejandra Gonzalez-Beltran",
+        "Alasdair J.G. Gray",
+        "Paul Groth",
+        "Carole Goble",
+        "Jeffrey S. Grethe",
+        "Jaap Heringa",
+        "Peter A.C ’t Hoen",
+        "Rob Hooft",
+        "Tobias Kuhn",
+        "Ruben Kok",
+        "Joost Kok",
+        "Scott J. Lusher",
+        "Maryann E. Martone",
+        "Albert Mons",
+        "Abel L. Packer",
+        "Bengt Persson",
+        "Philippe Rocca-Serra",
+        "Marco Roos",
+        "Rene van Schaik",
+        "Susanna-Assunta Sansone",
+        "Erik Schultes",
+        "Thierry Sengstag",
+        "Ted Slater",
+        "George Strawn",
+        "Morris A. Swertz",
+        "Mark Thompson",
+        "Johan van der Lei",
+        "Erik van Mulligen",
+        "Jan Velterop",
+        "Andra Waagmeester",
+        "Peter Wittenburg",
+        "Katherine Wolstencroft",
+        "Jun Zhao",
+        "Barend Mons"
+      ],
+      "year": 2016,
+      "journal": "Scientific Data",
+      "volume": "3",
+      "issue": "1",
+      "pages": "160018",
+      "verification": "Crossref journal-article record",
+      "id": "r41"
+    },
+    {
+      "doi": "10.3758/s13428-015-0664-2",
+      "title": "The prevalence of statistical reporting errors in psychology (1985–2013)",
+      "authors": [
+        "Michèle B. Nuijten",
+        "Chris H. J. Hartgerink",
+        "Marcel A. L. M. van Assen",
+        "Sacha Epskamp",
+        "Jelte M. Wicherts"
+      ],
+      "year": 2016,
+      "journal": "Behavior Research Methods",
+      "volume": "48",
+      "issue": "4",
+      "pages": "1205-1226",
+      "verification": "Issue year verified against publication record",
+      "id": "r42",
+      "verification_url": "https://link.springer.com/article/10.3758/s13428-015-0664-2"
+    },
+    {
+      "doi": "10.1371/journal.pone.0026828",
+      "title": "Willingness to Share Research Data Is Related to the Strength of the Evidence and the Quality of Reporting of Statistical Results",
+      "authors": [
+        "Jelte M. Wicherts",
+        "Marjan Bakker",
+        "Dylan Molenaar"
+      ],
+      "year": 2011,
+      "journal": "PLoS ONE",
+      "volume": "6",
+      "issue": "11",
+      "pages": "e26828",
+      "verification": "Crossref journal-article record",
+      "id": "r43"
+    },
+    {
+      "doi": "10.1126/scitranslmed.aaf5027",
+      "title": "What does research reproducibility mean?",
+      "authors": [
+        "Steven N. Goodman",
+        "Daniele Fanelli",
+        "John P. A. Ioannidis"
+      ],
+      "year": 2016,
+      "journal": "Science Translational Medicine",
+      "volume": "8",
+      "issue": "341",
+      "pages": null,
+      "verification": "Crossref journal-article record",
+      "id": "r44"
+    },
+    {
+      "doi": "10.1126/science.1213847",
+      "title": "Reproducible Research in Computational Science",
+      "authors": [
+        "Roger D. Peng"
+      ],
+      "year": 2011,
+      "journal": "Science",
+      "volume": "334",
+      "issue": "6060",
+      "pages": "1226-1227",
+      "verification": "Crossref journal-article record",
+      "id": "r45"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1003285",
+      "title": "Ten Simple Rules for Reproducible Computational Research",
+      "authors": [
+        "Geir Kjetil Sandve",
+        "Anton Nekrutenko",
+        "James Taylor",
+        "Eivind Hovig"
+      ],
+      "year": 2013,
+      "journal": "PLoS Computational Biology",
+      "volume": "9",
+      "issue": "10",
+      "pages": "e1003285",
+      "verification": "Crossref journal-article record",
+      "id": "r46"
+    },
+    {
+      "doi": "10.1214/ss/1177012601",
+      "title": "Inference from Grouped Continuous Data: A Review",
+      "authors": [
+        "Daniel F. Heitjan"
+      ],
+      "year": 1989,
+      "journal": "Statistical Science",
+      "volume": "4",
+      "issue": "2",
+      "pages": "164-179",
+      "verification": "Crossref journal-article record",
+      "id": "r47"
+    },
+    {
+      "doi": "10.1371/journal.pmed.0020124",
+      "title": "Why Most Published Research Findings Are False",
+      "authors": [
+        "John P. A. Ioannidis"
+      ],
+      "year": 2005,
+      "journal": "PLoS Medicine",
+      "volume": "2",
+      "issue": "8",
+      "pages": "e124",
+      "verification": "Crossref journal-article record",
+      "id": "r48"
+    },
+    {
+      "doi": "10.1126/science.aac4716",
+      "title": "Estimating the reproducibility of psychological science",
+      "authors": [
+        "Open Science Collaboration"
+      ],
+      "year": 2015,
+      "journal": "Science",
+      "volume": "349",
+      "issue": "6251",
+      "pages": "aac4716",
+      "verification": "Crossref journal-article record",
+      "id": "r49"
+    },
+    {
+      "doi": "10.5334/jors.bt",
+      "title": "Community Recommendations for Sustainable Scientific Software",
+      "authors": [
+        "Robert R. Downs",
+        "W. Christopher Lenhardt",
+        "Erin Robinson",
+        "Ethan Davis",
+        "Nicholas Weber"
+      ],
+      "year": 2015,
+      "journal": "Journal of Open Research Software",
+      "volume": "3",
+      "issue": "1",
+      "pages": "11",
+      "verification": "Crossref journal-article record",
+      "id": "r50"
+    },
+    {
+      "doi": "10.1186/s13059-015-0850-7",
+      "title": "Five selfish reasons to work reproducibly",
+      "authors": [
+        "Florian Markowetz"
+      ],
+      "year": 2015,
+      "journal": "Genome Biology",
+      "volume": "16",
+      "issue": "1",
+      "pages": "274",
+      "verification": "Crossref journal-article record",
+      "id": "r51"
+    },
+    {
+      "doi": "10.1038/s41562-016-0021",
+      "title": "A manifesto for reproducible science",
+      "authors": [
+        "Marcus R. Munafò",
+        "Brian A. Nosek",
+        "Dorothy V. M. Bishop",
+        "Katherine S. Button",
+        "Christopher D. Chambers",
+        "Nathalie Percie du Sert",
+        "Uri Simonsohn",
+        "Eric-Jan Wagenmakers",
+        "Jennifer J. Ware",
+        "John P. A. Ioannidis"
+      ],
+      "year": 2017,
+      "journal": "Nature Human Behaviour",
+      "volume": "1",
+      "issue": "1",
+      "pages": "0021",
+      "verification": "Crossref journal-article record",
+      "id": "r52"
+    },
+    {
+      "doi": "10.1177/2515245918770963",
+      "title": "Equivalence Testing for Psychological Research: A Tutorial",
+      "authors": [
+        "Daniël Lakens",
+        "Anne M. Scheel",
+        "Peder M. Isager"
+      ],
+      "year": 2018,
+      "journal": "Advances in Methods and Practices in Psychological Science",
+      "volume": "1",
+      "issue": "2",
+      "pages": "259-269",
+      "verification": "Crossref journal-article record",
+      "id": "r53"
+    },
+    {
+      "doi": "10.1177/2515245917746500",
+      "title": "Practical Solutions for Sharing Data and Materials From Psychological Research",
+      "authors": [
+        "Rick O. Gilmore",
+        "Joy Lorenzo Kennedy",
+        "Karen E. Adolph"
+      ],
+      "year": 2018,
+      "journal": "Advances in Methods and Practices in Psychological Science",
+      "volume": "1",
+      "issue": "1",
+      "pages": "121-130",
+      "verification": "Crossref journal-article record",
+      "id": "r54"
+    },
+    {
+      "doi": "10.1177/1948550616673876",
+      "title": "The GRIM Test: A Simple Technique Detects Numerous Anomalies in the Reporting of Results in Psychology",
+      "authors": [
+        "Nicholas J. L. Brown",
+        "James A. J. Heathers"
+      ],
+      "year": 2017,
+      "journal": "Social Psychological and Personality Science",
+      "volume": "8",
+      "issue": "4",
+      "pages": "363–369",
+      "verification": "SAGE publisher article",
+      "verification_url": "https://journals.sagepub.com/doi/10.1177/1948550616673876",
+      "id": "r55"
+    }
+  ],
+  "E. Edit localization, feasibility and set membership": [
+    {
+      "doi": "10.1016/0378-4754(93)90008-i",
+      "title": "Guaranteed nonlinear parameter estimation from bounded-error data via interval analysis",
+      "authors": [
+        "Luc Jaulin",
+        "Eric Walter"
+      ],
+      "year": 1993,
+      "journal": "Mathematics and Computers in Simulation",
+      "volume": "35",
+      "issue": "2",
+      "pages": "123-137",
+      "verification": "Crossref journal-article record",
+      "id": "r56"
+    },
+    {
+      "doi": "10.1016/0005-1098(93)90106-4",
+      "title": "Set inversion via interval analysis for nonlinear bounded-error estimation",
+      "authors": [
+        "Luc Jaulin",
+        "Eric Walter"
+      ],
+      "year": 1993,
+      "journal": "Automatica",
+      "volume": "29",
+      "issue": "4",
+      "pages": "1053-1064",
+      "verification": "Crossref journal-article record",
+      "id": "r57"
+    },
+    {
+      "doi": "10.1016/0378-4754(90)90002-z",
+      "title": "Estimation of parameter bounds from bounded-error data: a survey",
+      "authors": [
+        "Eric Walter",
+        "Hélène Piet-Lahanier"
+      ],
+      "year": 1990,
+      "journal": "Mathematics and Computers in Simulation",
+      "volume": "32",
+      "issue": "5-6",
+      "pages": "449-468",
+      "verification": "Crossref journal-article record",
+      "id": "r58"
+    },
+    {
+      "doi": "10.1016/0024-3795(89)90004-9",
+      "title": "Systems of linear interval equations",
+      "authors": [
+        "Jiri Rohn"
+      ],
+      "year": 1989,
+      "journal": "Linear Algebra and its Applications",
+      "volume": "126",
+      "issue": null,
+      "pages": "39-78",
+      "verification": "Crossref journal-article record",
+      "id": "r59"
+    },
+    {
+      "doi": "10.1287/opre.48.4.623.12420",
+      "title": "Inference-Based Sensitivity Analysis for Mixed Integer/Linear Programming",
+      "authors": [
+        "M. W. Dawande",
+        "J. N. Hooker"
+      ],
+      "year": 2000,
+      "journal": "Operations Research",
+      "volume": "48",
+      "issue": "4",
+      "pages": "623-634",
+      "verification": "Crossref journal-article record",
+      "id": "r60"
+    },
+    {
+      "doi": "10.1007/pl00009305",
+      "title": "A Helly-Type Theorem for Unions of Convex Sets",
+      "authors": [
+        "J. Matoušek"
+      ],
+      "year": 1997,
+      "journal": "Discrete & Computational Geometry",
+      "volume": "18",
+      "issue": "1",
+      "pages": "1-12",
+      "verification": "Crossref journal-article record",
+      "id": "r61"
+    },
+    {
+      "doi": "10.1002/nav.3800100123",
+      "title": "Programming with linear fractional functionals",
+      "authors": [
+        "A. Charnes",
+        "W. W. Cooper"
+      ],
+      "year": 1963,
+      "journal": "Naval Research Logistics Quarterly",
+      "volume": "10",
+      "issue": "1",
+      "pages": "273-274",
+      "verification": "Crossref journal-article record",
+      "id": "r62"
+    },
+    {
+      "doi": "10.1126/science.263.5147.641",
+      "title": "Verification, Validation, and Confirmation of Numerical Models in the Earth Sciences",
+      "authors": [
+        "Naomi Oreskes",
+        "Kristin Shrader-Frechette",
+        "Kenneth Belitz"
+      ],
+      "year": 1994,
+      "journal": "Science",
+      "volume": "263",
+      "issue": "5147",
+      "pages": "641-646",
+      "verification": "Crossref journal-article record",
+      "id": "r63"
+    },
+    {
+      "doi": "10.1080/01621459.1976.10481472",
+      "title": "A Systematic Approach to Automatic Edit and Imputation",
+      "authors": [
+        "I. P. Fellegi",
+        "D. Holt"
+      ],
+      "year": 1976,
+      "journal": "Journal of the American Statistical Association",
+      "volume": "71",
+      "issue": "353",
+      "pages": "17-35",
+      "verification": "Crossref journal-article record",
+      "id": "r64"
+    },
+    {
+      "doi": "10.1007/bf01580665",
+      "title": "Computability of global solutions to factorable nonconvex programs: Part I — Convex underestimating problems",
+      "authors": [
+        "Garth P. McCormick"
+      ],
+      "year": 1976,
+      "journal": "Mathematical Programming",
+      "volume": "10",
+      "issue": "1",
+      "pages": "147-175",
+      "verification": "Crossref journal-article record",
+      "id": "r65"
+    },
+    {
+      "doi": "10.1016/s0022-1694(01)00421-8",
+      "title": "Equifinality, data assimilation, and uncertainty estimation in mechanistic modelling of complex environmental systems using the GLUE methodology",
+      "authors": [
+        "Keith Beven",
+        "Jim Freer"
+      ],
+      "year": 2001,
+      "journal": "Journal of Hydrology",
+      "volume": "249",
+      "issue": "1-4",
+      "pages": "11-29",
+      "verification": "Crossref journal-article record",
+      "id": "r66"
+    }
+  ]
+}

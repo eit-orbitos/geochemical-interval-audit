@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Please cite the R08 preprint and cite the original sources when using their public tables.
+title: Cross-Partition Interval Auditing and Minimum-Edit Localization for Rounded Geochemical Summaries
+type: software
+version: R08
+date-released: 2026-12-09
+authors:
+  - family-names: Mladenovski
+    given-names: Toni
+  - family-names: Mladenski
+    given-names: Mihail
+repository-code: https://github.com/eit-orbitos/geochemical-interval-audit
+preferred-citation:
+  type: unpublished
+  title: Cross-Partition Interval Auditing and Minimum-Edit Localization for Rounded Geochemical Summaries
+  year: 2026
+  authors:
+    - family-names: Mladenovski
+      given-names: Toni
+    - family-names: Mladenski
+      given-names: Mihail
+  url: https://github.com/eit-orbitos/geochemical-interval-audit

@@ -1,0 +1,2243 @@
+[
+  {
+    "id": "r01",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Trajče",
+        "family": "Stafilov"
+      },
+      {
+        "given": "Robert",
+        "family": "Šajn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.46763/geol2539115s",
+    "title": "Spatial distribution of thallium in the soils of North Macedonia",
+    "container-title": "Geologica Macedonica",
+    "volume": "39",
+    "issue": "1",
+    "page": "15-26"
+  },
+  {
+    "id": "r02",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Trajče",
+        "family": "Stafilov"
+      },
+      {
+        "given": "Robert",
+        "family": "Šajn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.3390/min15101063",
+    "title": "Spatial Distribution of Uranium and Thorium in the Soils of North Macedonia",
+    "container-title": "Minerals",
+    "volume": "15",
+    "issue": "10",
+    "page": "1063"
+  },
+  {
+    "id": "r03",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Martiya",
+        "family": "Sadeghi"
+      },
+      {
+        "given": "Paola",
+        "family": "Petrosino"
+      },
+      {
+        "given": "Anna",
+        "family": "Ladenberger"
+      },
+      {
+        "given": "Stefano",
+        "family": "Albanese"
+      },
+      {
+        "given": "Madelen",
+        "family": "Andersson"
+      },
+      {
+        "given": "George",
+        "family": "Morris"
+      },
+      {
+        "given": "Annamaria",
+        "family": "Lima"
+      },
+      {
+        "given": "Benedetto",
+        "family": "De Vivo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.gexplo.2012.12.007",
+    "title": "Ce, La and Y concentrations in agricultural and grazing-land soils of Europe",
+    "container-title": "Journal of Geochemical Exploration",
+    "volume": "133",
+    "page": "202-213"
+  },
+  {
+    "id": "r04",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Masumi",
+        "family": "Ujiie-Mikoshiba"
+      },
+      {
+        "given": "Noboru",
+        "family": "Imai"
+      },
+      {
+        "given": "Shigeru",
+        "family": "Terashima"
+      },
+      {
+        "given": "Yoshiko",
+        "family": "Tachibana"
+      },
+      {
+        "given": "Takashi",
+        "family": "Okai"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.apgeochem.2005.12.002",
+    "title": "Geochemical mapping in northern Honshu, Japan",
+    "container-title": "Applied Geochemistry",
+    "volume": "21",
+    "issue": "3",
+    "page": "492-514"
+  },
+  {
+    "id": "r05",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Philippe",
+        "family": "Négrel"
+      },
+      {
+        "given": "Anna",
+        "family": "Ladenberger"
+      },
+      {
+        "given": "Alecos",
+        "family": "Demetriades"
+      },
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      },
+      {
+        "given": "Manfred",
+        "family": "Birke"
+      },
+      {
+        "given": "Martiya",
+        "family": "Sadeghi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.gexplo.2024.107618",
+    "title": "GEMAS: Boron as a geochemical proxy for weathering of European agricultural soil",
+    "container-title": "Journal of Geochemical Exploration",
+    "volume": "267",
+    "page": "107618"
+  },
+  {
+    "id": "r06",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Clea",
+        "family": "Fabian"
+      },
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      },
+      {
+        "given": "Karl",
+        "family": "Fabian"
+      },
+      {
+        "given": "Manfred",
+        "family": "Birke"
+      },
+      {
+        "given": "Rainer",
+        "family": "Baritz"
+      },
+      {
+        "given": "Edith",
+        "family": "Haslinger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.apgeochem.2014.07.017",
+    "title": "GEMAS: Spatial distribution of the pH of European agricultural and grazing land soil",
+    "container-title": "Applied Geochemistry",
+    "volume": "48",
+    "page": "207-216"
+  },
+  {
+    "id": "r07",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      },
+      {
+        "given": "Robert G.",
+        "family": "Garrett"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.scitotenv.2005.01.047",
+    "title": "Geochemical background—concept and reality",
+    "container-title": "Science of The Total Environment",
+    "volume": "350",
+    "issue": "1-3",
+    "page": "12-27"
+  },
+  {
+    "id": "r08",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      },
+      {
+        "given": "Patrice",
+        "family": "de Caritat"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "DOI": "10.1021/es001339o",
+    "title": "Intrinsic Flaws of Element Enrichment Factors (EFs) in Environmental Geochemistry",
+    "container-title": "Environmental Science & Technology",
+    "volume": "34",
+    "issue": "24",
+    "page": "5084-5091"
+  },
+  {
+    "id": "r09",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      },
+      {
+        "given": "Peter",
+        "family": "Filzmoser"
+      },
+      {
+        "given": "Robert G.",
+        "family": "Garrett"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "DOI": "10.1016/s0883-2927(01)00066-x",
+    "title": "Factor analysis applied to regional geochemical data: problems and possibilities",
+    "container-title": "Applied Geochemistry",
+    "volume": "17",
+    "issue": "3",
+    "page": "185-206"
+  },
+  {
+    "id": "r10",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "David B.",
+        "family": "Smith"
+      },
+      {
+        "given": "William F.",
+        "family": "Cannon"
+      },
+      {
+        "given": "Laurel G.",
+        "family": "Woodruff"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.apgeochem.2011.03.116",
+    "title": "A national-scale geochemical and mineralogical survey of soils of the conterminous United States",
+    "container-title": "Applied Geochemistry",
+    "volume": "26",
+    "page": "S250-S255"
+  },
+  {
+    "id": "r11",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Silvio J.",
+        "family": "Ramos"
+      },
+      {
+        "given": "Guilherme S.",
+        "family": "Dinali"
+      },
+      {
+        "given": "Cynthia",
+        "family": "Oliveira"
+      },
+      {
+        "given": "Gabriel C.",
+        "family": "Martins"
+      },
+      {
+        "given": "Cristiano G.",
+        "family": "Moreira"
+      },
+      {
+        "given": "José O.",
+        "family": "Siqueira"
+      },
+      {
+        "given": "Luiz R. G.",
+        "family": "Guilherme"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1007/s40726-016-0026-4",
+    "title": "Rare Earth Elements in the Soil Environment",
+    "container-title": "Current Pollution Reports",
+    "volume": "2",
+    "issue": "1",
+    "page": "28-50"
+  },
+  {
+    "id": "r12",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Manfred",
+        "family": "Birke"
+      },
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      },
+      {
+        "given": "Koen",
+        "family": "Oorts"
+      },
+      {
+        "given": "Uwe",
+        "family": "Rauch"
+      },
+      {
+        "given": "Alecos",
+        "family": "Demetriades"
+      },
+      {
+        "given": "Enrico",
+        "family": "Dinelli"
+      },
+      {
+        "given": "Anna",
+        "family": "Ladenberger"
+      },
+      {
+        "given": "Josip",
+        "family": "Halamić"
+      },
+      {
+        "given": "Mateja",
+        "family": "Gosar"
+      },
+      {
+        "given": "Fabian",
+        "family": "Jähne-Klingberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.apgeochem.2016.08.014",
+    "title": "Use of GEMAS data for risk assessment of cadmium in European agricultural and grazing land soil under the REACH Regulation",
+    "container-title": "Applied Geochemistry",
+    "volume": "74",
+    "page": "109-121"
+  },
+  {
+    "id": "r13",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Mélanie",
+        "family": "Davranche"
+      },
+      {
+        "given": "Olivier",
+        "family": "Pourret"
+      },
+      {
+        "given": "Gérard",
+        "family": "Gruau"
+      },
+      {
+        "given": "Aline",
+        "family": "Dia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jcis.2004.04.007",
+    "title": "Impact of humate complexation on the adsorption of REE onto Fe oxyhydroxide",
+    "container-title": "Journal of Colloid and Interface Science",
+    "volume": "277",
+    "issue": "2",
+    "page": "271-279"
+  },
+  {
+    "id": "r14",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Wenshuai",
+        "family": "Li"
+      },
+      {
+        "given": "Xiao-Ming",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.chemosphere.2020.126801",
+    "title": "Mobilization and partitioning of rare earth elements in the presence of humic acids and siderophores",
+    "container-title": "Chemosphere",
+    "volume": "254",
+    "page": "126801"
+  },
+  {
+    "id": "r15",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "B.",
+        "family": "Kříbek"
+      },
+      {
+        "given": "J.",
+        "family": "Zachariáš"
+      },
+      {
+        "given": "I.",
+        "family": "Knésl"
+      },
+      {
+        "given": "J.",
+        "family": "Míková"
+      },
+      {
+        "given": "M.",
+        "family": "Mihaljevič"
+      },
+      {
+        "given": "F.",
+        "family": "Veselovský"
+      },
+      {
+        "given": "O.",
+        "family": "Bamba"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.gexplo.2016.05.007",
+    "title": "Geochemistry, mineralogy, and isotope composition of Pb, Zn, and Cu in primary ores, gossan and barren ferruginous crust from the Perkoa base metal deposit, Burkina Faso",
+    "container-title": "Journal of Geochemical Exploration",
+    "volume": "168",
+    "page": "49-64"
+  },
+  {
+    "id": "r16",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "J. J.",
+        "family": "Egozcue"
+      },
+      {
+        "given": "V.",
+        "family": "Pawlowsky-Glahn"
+      },
+      {
+        "given": "G.",
+        "family": "Mateu-Figueras"
+      },
+      {
+        "given": "C.",
+        "family": "Barceló-Vidal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "DOI": "10.1023/a:1023818214614",
+    "title": "Isometric Logratio Transformations for Compositional Data Analysis",
+    "container-title": "Mathematical Geology",
+    "volume": "35",
+    "issue": "3",
+    "page": "279-300"
+  },
+  {
+    "id": "r17",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Aitchison"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "DOI": "10.1093/biomet/70.1.57",
+    "title": "Principal component analysis of compositional data",
+    "container-title": "Biometrika",
+    "volume": "70",
+    "issue": "1",
+    "page": "57-65"
+  },
+  {
+    "id": "r18",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Aitchison"
+      },
+      {
+        "given": "C.",
+        "family": "Barceló-Vidal"
+      },
+      {
+        "given": "J. A.",
+        "family": "Martín-Fernández"
+      },
+      {
+        "given": "V.",
+        "family": "Pawlowsky-Glahn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "DOI": "10.1023/a:1007529726302",
+    "title": "Logratio Analysis and Compositional Distance",
+    "container-title": "Mathematical Geology",
+    "volume": "32",
+    "issue": "3",
+    "page": "271-275"
+  },
+  {
+    "id": "r19",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Filzmoser"
+      },
+      {
+        "given": "Karel",
+        "family": "Hron"
+      },
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.scitotenv.2009.08.008",
+    "title": "Univariate statistical analysis of environmental (compositional) data: Problems and possibilities",
+    "container-title": "Science of The Total Environment",
+    "volume": "407",
+    "issue": "23",
+    "page": "6100-6108"
+  },
+  {
+    "id": "r20",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Filzmoser"
+      },
+      {
+        "given": "Karel",
+        "family": "Hron"
+      },
+      {
+        "given": "Clemens",
+        "family": "Reimann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "DOI": "10.1002/env.966",
+    "title": "Principal component analysis for compositional data with outliers",
+    "container-title": "Environmetrics",
+    "volume": "20",
+    "issue": "6",
+    "page": "621-632"
+  },
+  {
+    "id": "r21",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Buccianti"
+      },
+      {
+        "given": "E.",
+        "family": "Grunsky"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.gexplo.2014.03.022",
+    "title": "Compositional data analysis in geochemistry: Are we sure to see what really occurs during natural processes?",
+    "container-title": "Journal of Geochemical Exploration",
+    "volume": "141",
+    "page": "1-5"
+  },
+  {
+    "id": "r22",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "K. Gerald",
+        "family": "van den Boogaart"
+      },
+      {
+        "given": "R.",
+        "family": "Tolosana-Delgado"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cageo.2006.11.017",
+    "title": "“compositions”: A unified R package to analyze compositional data",
+    "container-title": "Computers & Geosciences",
+    "volume": "34",
+    "issue": "4",
+    "page": "320-338"
+  },
+  {
+    "id": "r23",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Aitchison"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "DOI": "10.1111/j.2517-6161.1982.tb01195.x",
+    "title": "The Statistical Analysis of Compositional Data",
+    "container-title": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "volume": "44",
+    "issue": "2",
+    "page": "139-160"
+  },
+  {
+    "id": "r24",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "J. J.",
+        "family": "Egozcue"
+      },
+      {
+        "given": "V.",
+        "family": "Pawlowsky-Glahn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "DOI": "10.1007/s11004-005-7381-9",
+    "title": "Groups of Parts and Their Balances in Compositional Data Analysis",
+    "container-title": "Mathematical Geology",
+    "volume": "37",
+    "issue": "7",
+    "page": "795-828"
+  },
+  {
+    "id": "r25",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Gregory B.",
+        "family": "Gloor"
+      },
+      {
+        "given": "Jean M.",
+        "family": "Macklaim"
+      },
+      {
+        "given": "Vera",
+        "family": "Pawlowsky-Glahn"
+      },
+      {
+        "given": "Juan J.",
+        "family": "Egozcue"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.3389/fmicb.2017.02224",
+    "title": "Microbiome Datasets Are Compositional: And This Is Not Optional",
+    "container-title": "Frontiers in Microbiology",
+    "volume": "8",
+    "page": "2224"
+  },
+  {
+    "id": "r26",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "David",
+        "family": "Lovell"
+      },
+      {
+        "given": "Vera",
+        "family": "Pawlowsky-Glahn"
+      },
+      {
+        "given": "Juan José",
+        "family": "Egozcue"
+      },
+      {
+        "given": "Samuel",
+        "family": "Marguerat"
+      },
+      {
+        "given": "Jürg",
+        "family": "Bähler"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1371/journal.pcbi.1004075",
+    "title": "Proportionality: A Valid Alternative to Correlation for Relative Data",
+    "container-title": "PLOS Computational Biology",
+    "volume": "11",
+    "issue": "3",
+    "page": "e1004075"
+  },
+  {
+    "id": "r27",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "John",
+        "family": "Aitchison"
+      },
+      {
+        "given": "Michael",
+        "family": "Greenacre"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "DOI": "10.1111/1467-9876.00275",
+    "title": "Biplots of compositional data",
+    "container-title": "Journal of the Royal Statistical Society: Series C (Applied Statistics)",
+    "volume": "51",
+    "issue": "4",
+    "page": "375–392"
+  },
+  {
+    "id": "r28",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Dennis R.",
+        "family": "Helsel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.chemosphere.2006.04.051",
+    "title": "Fabricating data: How substituting values for nondetects can ruin results, and what can be done about it",
+    "container-title": "Chemosphere",
+    "volume": "65",
+    "issue": "11",
+    "page": "2434-2439"
+  },
+  {
+    "id": "r29",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Naihua",
+        "family": "Duan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "DOI": "10.1080/01621459.1983.10478017",
+    "title": "Smearing Estimate: A Nonparametric Retransformation Method",
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "78",
+    "issue": "383",
+    "page": "605-610"
+  },
+  {
+    "id": "r30",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "G. E. P.",
+        "family": "Box"
+      },
+      {
+        "given": "D. R.",
+        "family": "Cox"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1964
+        ]
+      ]
+    },
+    "DOI": "10.1111/j.2517-6161.1964.tb00553.x",
+    "title": "An Analysis of Transformations",
+    "container-title": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "volume": "26",
+    "issue": "2",
+    "page": "211-243"
+  },
+  {
+    "id": "r31",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Javier",
+        "family": "Palarea-Albaladejo"
+      },
+      {
+        "given": "Josep Antoni",
+        "family": "Martín-Fernández"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.chemolab.2015.02.019",
+    "title": "zCompositions — R package for multivariate imputation of left-censored data under a compositional approach",
+    "container-title": "Chemometrics and Intelligent Laboratory Systems",
+    "volume": "143",
+    "page": "85-96"
+  },
+  {
+    "id": "r32",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Dennis R.",
+        "family": "Helsel"
+      },
+      {
+        "given": "Timothy A.",
+        "family": "Cohn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "DOI": "10.1029/wr024i012p01997",
+    "title": "Estimation of descriptive statistics for multiply censored water quality data",
+    "container-title": "Water Resources Research",
+    "volume": "24",
+    "issue": "12",
+    "page": "1997-2004"
+  },
+  {
+    "id": "r33",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Lopaka",
+        "family": "Lee"
+      },
+      {
+        "given": "Dennis",
+        "family": "Helsel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.apgeochem.2005.03.008",
+    "title": "Baseline models of trace elements in major aquifers of the United States",
+    "container-title": "Applied Geochemistry",
+    "volume": "20",
+    "issue": "8",
+    "page": "1560-1570"
+  },
+  {
+    "id": "r34",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Ronald C.",
+        "family": "Antweiler"
+      },
+      {
+        "given": "Howard E.",
+        "family": "Taylor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1021/es071301c",
+    "title": "Evaluation of Statistical Treatments of Left-Censored Environmental Data using Coincident Uncensored Data Sets: I. Summary Statistics",
+    "container-title": "Environmental Science & Technology",
+    "volume": "42",
+    "issue": "10",
+    "page": "3732-3738"
+  },
+  {
+    "id": "r35",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "J.A.",
+        "family": "Martín-Fernández"
+      },
+      {
+        "given": "K.",
+        "family": "Hron"
+      },
+      {
+        "given": "M.",
+        "family": "Templ"
+      },
+      {
+        "given": "P.",
+        "family": "Filzmoser"
+      },
+      {
+        "given": "J.",
+        "family": "Palarea-Albaladejo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.csda.2012.02.012",
+    "title": "Model-based replacement of rounded zeros in compositional data: Classical and robust approaches",
+    "container-title": "Computational Statistics & Data Analysis",
+    "volume": "56",
+    "issue": "9",
+    "page": "2688-2704"
+  },
+  {
+    "id": "r36",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Niloofar",
+        "family": "Shoari"
+      },
+      {
+        "given": "Jean-Sébastien",
+        "family": "Dubé"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1002/etc.4046",
+    "title": "Toward improved analysis of concentration data: Embracing nondetects",
+    "container-title": "Environmental Toxicology and Chemistry",
+    "volume": "37",
+    "issue": "3",
+    "page": "643-656"
+  },
+  {
+    "id": "r37",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jeremy M. G.",
+        "family": "Taylor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "DOI": "10.1080/01621459.1986.10478246",
+    "title": "The Retransformed Mean after a Fitted Power Transformation",
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "81",
+    "issue": "393",
+    "page": "114-118"
+  },
+  {
+    "id": "r38",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Richard W.",
+        "family": "Hornung"
+      },
+      {
+        "given": "Laurence D.",
+        "family": "Reed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "DOI": "10.1080/1047322x.1990.10389587",
+    "title": "Estimation of Average Concentration in the Presence of Nondetectable Values",
+    "container-title": "Applied Occupational and Environmental Hygiene",
+    "volume": "5",
+    "issue": "1",
+    "page": "46-51"
+  },
+  {
+    "id": "r39",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jay H.",
+        "family": "Lubin"
+      },
+      {
+        "given": "Joanne S.",
+        "family": "Colt"
+      },
+      {
+        "given": "David",
+        "family": "Camann"
+      },
+      {
+        "given": "Scott",
+        "family": "Davis"
+      },
+      {
+        "given": "James R.",
+        "family": "Cerhan"
+      },
+      {
+        "given": "Richard K.",
+        "family": "Severson"
+      },
+      {
+        "given": "Leslie",
+        "family": "Bernstein"
+      },
+      {
+        "given": "Patricia",
+        "family": "Hartge"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "DOI": "10.1289/ehp.7199",
+    "title": "Epidemiologic Evaluation of Measurement Data in the Presence of Detection Limits",
+    "container-title": "Environmental Health Perspectives",
+    "volume": "112",
+    "issue": "17",
+    "page": "1691-1696"
+  },
+  {
+    "id": "r40",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel F.",
+        "family": "Heitjan"
+      },
+      {
+        "given": "Donald B.",
+        "family": "Rubin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "DOI": "10.1214/aos/1176348396",
+    "title": "Ignorability and Coarse Data",
+    "container-title": "The Annals of Statistics",
+    "volume": "19",
+    "issue": "4",
+    "page": "2244-2253"
+  },
+  {
+    "id": "r41",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Mark D.",
+        "family": "Wilkinson"
+      },
+      {
+        "given": "Michel",
+        "family": "Dumontier"
+      },
+      {
+        "given": "IJsbrand Jan",
+        "family": "Aalbersberg"
+      },
+      {
+        "given": "Gabrielle",
+        "family": "Appleton"
+      },
+      {
+        "given": "Myles",
+        "family": "Axton"
+      },
+      {
+        "given": "Arie",
+        "family": "Baak"
+      },
+      {
+        "given": "Niklas",
+        "family": "Blomberg"
+      },
+      {
+        "given": "Jan-Willem",
+        "family": "Boiten"
+      },
+      {
+        "given": "Luiz Bonino da Silva",
+        "family": "Santos"
+      },
+      {
+        "given": "Philip E.",
+        "family": "Bourne"
+      },
+      {
+        "given": "Jildau",
+        "family": "Bouwman"
+      },
+      {
+        "given": "Anthony J.",
+        "family": "Brookes"
+      },
+      {
+        "given": "Tim",
+        "family": "Clark"
+      },
+      {
+        "given": "Mercè",
+        "family": "Crosas"
+      },
+      {
+        "given": "Ingrid",
+        "family": "Dillo"
+      },
+      {
+        "given": "Olivier",
+        "family": "Dumon"
+      },
+      {
+        "given": "Scott",
+        "family": "Edmunds"
+      },
+      {
+        "given": "Chris T.",
+        "family": "Evelo"
+      },
+      {
+        "given": "Richard",
+        "family": "Finkers"
+      },
+      {
+        "given": "Alejandra",
+        "family": "Gonzalez-Beltran"
+      },
+      {
+        "given": "Alasdair J.G.",
+        "family": "Gray"
+      },
+      {
+        "given": "Paul",
+        "family": "Groth"
+      },
+      {
+        "given": "Carole",
+        "family": "Goble"
+      },
+      {
+        "given": "Jeffrey S.",
+        "family": "Grethe"
+      },
+      {
+        "given": "Jaap",
+        "family": "Heringa"
+      },
+      {
+        "given": "Peter A.C ’t",
+        "family": "Hoen"
+      },
+      {
+        "given": "Rob",
+        "family": "Hooft"
+      },
+      {
+        "given": "Tobias",
+        "family": "Kuhn"
+      },
+      {
+        "given": "Ruben",
+        "family": "Kok"
+      },
+      {
+        "given": "Joost",
+        "family": "Kok"
+      },
+      {
+        "given": "Scott J.",
+        "family": "Lusher"
+      },
+      {
+        "given": "Maryann E.",
+        "family": "Martone"
+      },
+      {
+        "given": "Albert",
+        "family": "Mons"
+      },
+      {
+        "given": "Abel L.",
+        "family": "Packer"
+      },
+      {
+        "given": "Bengt",
+        "family": "Persson"
+      },
+      {
+        "given": "Philippe",
+        "family": "Rocca-Serra"
+      },
+      {
+        "given": "Marco",
+        "family": "Roos"
+      },
+      {
+        "given": "Rene",
+        "family": "van Schaik"
+      },
+      {
+        "given": "Susanna-Assunta",
+        "family": "Sansone"
+      },
+      {
+        "given": "Erik",
+        "family": "Schultes"
+      },
+      {
+        "given": "Thierry",
+        "family": "Sengstag"
+      },
+      {
+        "given": "Ted",
+        "family": "Slater"
+      },
+      {
+        "given": "George",
+        "family": "Strawn"
+      },
+      {
+        "given": "Morris A.",
+        "family": "Swertz"
+      },
+      {
+        "given": "Mark",
+        "family": "Thompson"
+      },
+      {
+        "given": "Johan",
+        "family": "van der Lei"
+      },
+      {
+        "given": "Erik",
+        "family": "van Mulligen"
+      },
+      {
+        "given": "Jan",
+        "family": "Velterop"
+      },
+      {
+        "given": "Andra",
+        "family": "Waagmeester"
+      },
+      {
+        "given": "Peter",
+        "family": "Wittenburg"
+      },
+      {
+        "given": "Katherine",
+        "family": "Wolstencroft"
+      },
+      {
+        "given": "Jun",
+        "family": "Zhao"
+      },
+      {
+        "given": "Barend",
+        "family": "Mons"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1038/sdata.2016.18",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "container-title": "Scientific Data",
+    "volume": "3",
+    "issue": "1",
+    "page": "160018"
+  },
+  {
+    "id": "r42",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Michèle B.",
+        "family": "Nuijten"
+      },
+      {
+        "given": "Chris H. J.",
+        "family": "Hartgerink"
+      },
+      {
+        "given": "Marcel A. L. M.",
+        "family": "van Assen"
+      },
+      {
+        "given": "Sacha",
+        "family": "Epskamp"
+      },
+      {
+        "given": "Jelte M.",
+        "family": "Wicherts"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.3758/s13428-015-0664-2",
+    "title": "The prevalence of statistical reporting errors in psychology (1985–2013)",
+    "container-title": "Behavior Research Methods",
+    "volume": "48",
+    "issue": "4",
+    "page": "1205-1226"
+  },
+  {
+    "id": "r43",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jelte M.",
+        "family": "Wicherts"
+      },
+      {
+        "given": "Marjan",
+        "family": "Bakker"
+      },
+      {
+        "given": "Dylan",
+        "family": "Molenaar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1371/journal.pone.0026828",
+    "title": "Willingness to Share Research Data Is Related to the Strength of the Evidence and the Quality of Reporting of Statistical Results",
+    "container-title": "PLoS ONE",
+    "volume": "6",
+    "issue": "11",
+    "page": "e26828"
+  },
+  {
+    "id": "r44",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Steven N.",
+        "family": "Goodman"
+      },
+      {
+        "given": "Daniele",
+        "family": "Fanelli"
+      },
+      {
+        "given": "John P. A.",
+        "family": "Ioannidis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1126/scitranslmed.aaf5027",
+    "title": "What does research reproducibility mean?",
+    "container-title": "Science Translational Medicine",
+    "volume": "8",
+    "issue": "341"
+  },
+  {
+    "id": "r45",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Roger D.",
+        "family": "Peng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1126/science.1213847",
+    "title": "Reproducible Research in Computational Science",
+    "container-title": "Science",
+    "volume": "334",
+    "issue": "6060",
+    "page": "1226-1227"
+  },
+  {
+    "id": "r46",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Geir Kjetil",
+        "family": "Sandve"
+      },
+      {
+        "given": "Anton",
+        "family": "Nekrutenko"
+      },
+      {
+        "given": "James",
+        "family": "Taylor"
+      },
+      {
+        "given": "Eivind",
+        "family": "Hovig"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "DOI": "10.1371/journal.pcbi.1003285",
+    "title": "Ten Simple Rules for Reproducible Computational Research",
+    "container-title": "PLoS Computational Biology",
+    "volume": "9",
+    "issue": "10",
+    "page": "e1003285"
+  },
+  {
+    "id": "r47",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel F.",
+        "family": "Heitjan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "DOI": "10.1214/ss/1177012601",
+    "title": "Inference from Grouped Continuous Data: A Review",
+    "container-title": "Statistical Science",
+    "volume": "4",
+    "issue": "2",
+    "page": "164-179"
+  },
+  {
+    "id": "r48",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "John P. A.",
+        "family": "Ioannidis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "DOI": "10.1371/journal.pmed.0020124",
+    "title": "Why Most Published Research Findings Are False",
+    "container-title": "PLoS Medicine",
+    "volume": "2",
+    "issue": "8",
+    "page": "e124"
+  },
+  {
+    "id": "r49",
+    "type": "article-journal",
+    "author": [
+      {
+        "literal": "Open Science Collaboration"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1126/science.aac4716",
+    "title": "Estimating the reproducibility of psychological science",
+    "container-title": "Science",
+    "volume": "349",
+    "issue": "6251",
+    "page": "aac4716"
+  },
+  {
+    "id": "r50",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Robert R.",
+        "family": "Downs"
+      },
+      {
+        "given": "W. Christopher",
+        "family": "Lenhardt"
+      },
+      {
+        "given": "Erin",
+        "family": "Robinson"
+      },
+      {
+        "given": "Ethan",
+        "family": "Davis"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Weber"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.5334/jors.bt",
+    "title": "Community Recommendations for Sustainable Scientific Software",
+    "container-title": "Journal of Open Research Software",
+    "volume": "3",
+    "issue": "1",
+    "page": "11"
+  },
+  {
+    "id": "r51",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Florian",
+        "family": "Markowetz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.1186/s13059-015-0850-7",
+    "title": "Five selfish reasons to work reproducibly",
+    "container-title": "Genome Biology",
+    "volume": "16",
+    "issue": "1",
+    "page": "274"
+  },
+  {
+    "id": "r52",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Marcus R.",
+        "family": "Munafò"
+      },
+      {
+        "given": "Brian A.",
+        "family": "Nosek"
+      },
+      {
+        "given": "Dorothy V. M.",
+        "family": "Bishop"
+      },
+      {
+        "given": "Katherine S.",
+        "family": "Button"
+      },
+      {
+        "given": "Christopher D.",
+        "family": "Chambers"
+      },
+      {
+        "given": "Nathalie Percie du",
+        "family": "Sert"
+      },
+      {
+        "given": "Uri",
+        "family": "Simonsohn"
+      },
+      {
+        "given": "Eric-Jan",
+        "family": "Wagenmakers"
+      },
+      {
+        "given": "Jennifer J.",
+        "family": "Ware"
+      },
+      {
+        "given": "John P. A.",
+        "family": "Ioannidis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1038/s41562-016-0021",
+    "title": "A manifesto for reproducible science",
+    "container-title": "Nature Human Behaviour",
+    "volume": "1",
+    "issue": "1",
+    "page": "0021"
+  },
+  {
+    "id": "r53",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniël",
+        "family": "Lakens"
+      },
+      {
+        "given": "Anne M.",
+        "family": "Scheel"
+      },
+      {
+        "given": "Peder M.",
+        "family": "Isager"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1177/2515245918770963",
+    "title": "Equivalence Testing for Psychological Research: A Tutorial",
+    "container-title": "Advances in Methods and Practices in Psychological Science",
+    "volume": "1",
+    "issue": "2",
+    "page": "259-269"
+  },
+  {
+    "id": "r54",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Rick O.",
+        "family": "Gilmore"
+      },
+      {
+        "given": "Joy Lorenzo",
+        "family": "Kennedy"
+      },
+      {
+        "given": "Karen E.",
+        "family": "Adolph"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1177/2515245917746500",
+    "title": "Practical Solutions for Sharing Data and Materials From Psychological Research",
+    "container-title": "Advances in Methods and Practices in Psychological Science",
+    "volume": "1",
+    "issue": "1",
+    "page": "121-130"
+  },
+  {
+    "id": "r55",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Nicholas J. L.",
+        "family": "Brown"
+      },
+      {
+        "given": "James A. J.",
+        "family": "Heathers"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1177/1948550616673876",
+    "title": "The GRIM Test: A Simple Technique Detects Numerous Anomalies in the Reporting of Results in Psychology",
+    "container-title": "Social Psychological and Personality Science",
+    "volume": "8",
+    "issue": "4",
+    "page": "363–369"
+  },
+  {
+    "id": "r56",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Luc",
+        "family": "Jaulin"
+      },
+      {
+        "given": "Eric",
+        "family": "Walter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "DOI": "10.1016/0378-4754(93)90008-i",
+    "title": "Guaranteed nonlinear parameter estimation from bounded-error data via interval analysis",
+    "container-title": "Mathematics and Computers in Simulation",
+    "volume": "35",
+    "issue": "2",
+    "page": "123-137"
+  },
+  {
+    "id": "r57",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Luc",
+        "family": "Jaulin"
+      },
+      {
+        "given": "Eric",
+        "family": "Walter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "DOI": "10.1016/0005-1098(93)90106-4",
+    "title": "Set inversion via interval analysis for nonlinear bounded-error estimation",
+    "container-title": "Automatica",
+    "volume": "29",
+    "issue": "4",
+    "page": "1053-1064"
+  },
+  {
+    "id": "r58",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Eric",
+        "family": "Walter"
+      },
+      {
+        "given": "Hélène",
+        "family": "Piet-Lahanier"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "DOI": "10.1016/0378-4754(90)90002-z",
+    "title": "Estimation of parameter bounds from bounded-error data: a survey",
+    "container-title": "Mathematics and Computers in Simulation",
+    "volume": "32",
+    "issue": "5-6",
+    "page": "449-468"
+  },
+  {
+    "id": "r59",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jiri",
+        "family": "Rohn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "DOI": "10.1016/0024-3795(89)90004-9",
+    "title": "Systems of linear interval equations",
+    "container-title": "Linear Algebra and its Applications",
+    "volume": "126",
+    "page": "39-78"
+  },
+  {
+    "id": "r60",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "M. W.",
+        "family": "Dawande"
+      },
+      {
+        "given": "J. N.",
+        "family": "Hooker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "DOI": "10.1287/opre.48.4.623.12420",
+    "title": "Inference-Based Sensitivity Analysis for Mixed Integer/Linear Programming",
+    "container-title": "Operations Research",
+    "volume": "48",
+    "issue": "4",
+    "page": "623-634"
+  },
+  {
+    "id": "r61",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "J.",
+        "family": "Matoušek"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "DOI": "10.1007/pl00009305",
+    "title": "A Helly-Type Theorem for Unions of Convex Sets",
+    "container-title": "Discrete & Computational Geometry",
+    "volume": "18",
+    "issue": "1",
+    "page": "1-12"
+  },
+  {
+    "id": "r62",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Charnes"
+      },
+      {
+        "given": "W. W.",
+        "family": "Cooper"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1963
+        ]
+      ]
+    },
+    "DOI": "10.1002/nav.3800100123",
+    "title": "Programming with linear fractional functionals",
+    "container-title": "Naval Research Logistics Quarterly",
+    "volume": "10",
+    "issue": "1",
+    "page": "273-274"
+  },
+  {
+    "id": "r63",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Naomi",
+        "family": "Oreskes"
+      },
+      {
+        "given": "Kristin",
+        "family": "Shrader-Frechette"
+      },
+      {
+        "given": "Kenneth",
+        "family": "Belitz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "DOI": "10.1126/science.263.5147.641",
+    "title": "Verification, Validation, and Confirmation of Numerical Models in the Earth Sciences",
+    "container-title": "Science",
+    "volume": "263",
+    "issue": "5147",
+    "page": "641-646"
+  },
+  {
+    "id": "r64",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "I. P.",
+        "family": "Fellegi"
+      },
+      {
+        "given": "D.",
+        "family": "Holt"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "DOI": "10.1080/01621459.1976.10481472",
+    "title": "A Systematic Approach to Automatic Edit and Imputation",
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "71",
+    "issue": "353",
+    "page": "17-35"
+  },
+  {
+    "id": "r65",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Garth P.",
+        "family": "McCormick"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "DOI": "10.1007/bf01580665",
+    "title": "Computability of global solutions to factorable nonconvex programs: Part I — Convex underestimating problems",
+    "container-title": "Mathematical Programming",
+    "volume": "10",
+    "issue": "1",
+    "page": "147-175"
+  },
+  {
+    "id": "r66",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Keith",
+        "family": "Beven"
+      },
+      {
+        "given": "Jim",
+        "family": "Freer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "DOI": "10.1016/s0022-1694(01)00421-8",
+    "title": "Equifinality, data assimilation, and uncertainty estimation in mechanistic modelling of complex environmental systems using the GLUE methodology",
+    "container-title": "Journal of Hydrology",
+    "volume": "249",
+    "issue": "1-4",
+    "page": "11-29"
+  }
+]
