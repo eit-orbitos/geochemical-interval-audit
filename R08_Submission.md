@@ -203,7 +203,7 @@ The interval audit separated two kinds of conflict in the public tables. U and T
 
 **Competing interests.** The authors declare no competing interests.
 
-**Author contributions.** Toni Mladenovski and Mihail Mladenski developed and reviewed the manuscript. EIT Networks LLC provided technical support for reproducibility.
+**Author contributions.** Toni Mladenovski and Mihail Mladenski developed and reviewed the manuscript.
 
 # References
 

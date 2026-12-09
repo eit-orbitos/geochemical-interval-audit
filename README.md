@@ -1,7 +1,6 @@
 # Cross-partition interval auditing in geochemistry
 
 **R08 preprint** by Toni Mladenovski and Mihail Mladenski.
-Technical reproducibility support from EIT Networks LLC.
 
 The paper derives exact interval bounds for rounded and weighted summary
 statistics, characterizes conflicts with an interval graph, and checks
